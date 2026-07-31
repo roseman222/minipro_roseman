@@ -1,0 +1,86 @@
+<view class="container">
+  <!-- Banner轮播图 - 使用CDN图片 -->
+  <view class="banner-container">
+    <swiper class="banner-swiper" indicator-dots="true" autoplay="true" interval="3000" duration="500" circular="true">
+      <swiper-item>
+        <view class="banner-item banner-xue">
+          <text class="banner-text">学</text>
+        </view>
+      </swiper-item>
+      <swiper-item>
+        <view class="banner-item banner-hai">
+          <text class="banner-text">海</text>
+        </view>
+      </swiper-item>
+      <swiper-item>
+        <view class="banner-item banner-wu">
+          <text class="banner-text">无</text>
+        </view>
+      </swiper-item>
+      <swiper-item>
+        <view class="banner-item banner-ya">
+          <text class="banner-text">涯</text>
+        </view>
+      </swiper-item>
+    </swiper>
+  </view>
+
+  <!-- 九宫格 -->
+  <view class="grid-container">
+    <!-- 第一行 -->
+    <view class="grid-row">
+      <view class="grid-item" bindtap="onTapItem" data-name="生理">
+        <view class="grid-icon" style="background-color: #ff6b6b;">
+          <text class="icon-text">生</text>
+        </view>
+        <text class="grid-label">生理</text>
+      </view>
+      <view class="grid-item" bindtap="onTapItem" data-name="心理">
+        <view class="grid-icon" style="background-color: #ffa502;">
+          <text class="icon-text">心</text>
+        </view>
+        <text class="grid-label">心理</text>
+      </view>
+      <view class="grid-item" bindtap="onTapItem" data-name="哲学">
+        <view class="grid-icon" style="background-color: #ffd700;">
+          <text class="icon-text">哲</text>
+        </view>
+        <text class="grid-label">哲学</text>
+      </view>
+    </view>
+
+    <!-- 第二行（中间留白） -->
+    <view class="grid-row">
+      <view class="grid-item" bindtap="onTapItem" data-name="文学">
+        <view class="grid-icon" style="background-color: #2ed573;">
+          <text class="icon-text">文</text>
+        </view>
+        <text class="grid-label">文学</text>
+      </view>
+      <view class="grid-item empty"></view>
+      <view class="grid-item" bindtap="onTapItem" data-name="外语">
+        <view class="grid-icon" style="background-color: #1e90ff;">
+          <text class="icon-text">外</text>
+        </view>
+        <text class="grid-label">外语</text>
+      </view>
+    </view>
+
+    <!-- 第三行 -->
+    <view class="grid-row">
+      <view class="grid-item" bindtap="onTapItem" data-name="生活">
+        <view class="grid-icon" style="background-color: #00ced1;">
+          <text class="icon-text">活</text>
+        </view>
+        <text class="grid-label">生活</text>
+      </view>
+      <view class="grid-item" bindtap="onTapItem" data-name="理财">
+        <view class="grid-icon" style="background-color: #8b5cf6;">
+          <text class="icon-text">财</text>
+        </view>
+        <text class="grid-label">理财</text>
+      </view>
+      <view class="grid-item empty"></view>
+    </view>
+  </view>
+</view>
