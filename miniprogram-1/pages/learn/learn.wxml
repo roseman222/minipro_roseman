@@ -1,25 +1,25 @@
 <view class="container">
-  <!-- Banner轮播图 - 使用CDN图片 -->
+  <!-- Banner轮播图 - 使用本地图片 -->
   <view class="banner-container">
     <swiper class="banner-swiper" indicator-dots="true" autoplay="true" interval="3000" duration="500" circular="true">
       <swiper-item>
-        <view class="banner-item banner-xue">
-          <text class="banner-text">学</text>
+        <view class="banner-item">
+          <image src="../../assets/banner/xue.webp" class="banner-image" mode="aspectFill"></image>
         </view>
       </swiper-item>
       <swiper-item>
-        <view class="banner-item banner-hai">
-          <text class="banner-text">海</text>
+        <view class="banner-item">
+          <image src="../../assets/banner/hai.webp" class="banner-image" mode="aspectFill"></image>
         </view>
       </swiper-item>
       <swiper-item>
-        <view class="banner-item banner-wu">
-          <text class="banner-text">无</text>
+        <view class="banner-item">
+          <image src="../../assets/banner/wu.webp" class="banner-image" mode="aspectFill"></image>
         </view>
       </swiper-item>
       <swiper-item>
-        <view class="banner-item banner-ya">
-          <text class="banner-text">涯</text>
+        <view class="banner-item">
+          <image src="../../assets/banner/ya.webp" class="banner-image" mode="aspectFill"></image>
         </view>
       </swiper-item>
     </swiper>
@@ -57,7 +57,14 @@
         </view>
         <text class="grid-label">文学</text>
       </view>
-      <view class="grid-item empty"></view>
+      <!-- DIY特殊格子 -->
+    <view class="grid-item diy" bindtap="onTapItem" data-name="DIY">
+      <view class="grid-icon" style="background: rgba(255,255,255,0.2);">
+        <text class="icon-text">✨</text>
+      </view>
+      <text class="grid-label">DIY</text>
+    </view>
+
       <view class="grid-item" bindtap="onTapItem" data-name="外语">
         <view class="grid-icon" style="background-color: #1e90ff;">
           <text class="icon-text">外</text>
@@ -80,7 +87,13 @@
         </view>
         <text class="grid-label">理财</text>
       </view>
-      <view class="grid-item empty"></view>
+      <view class="grid-item" bindtap="onTapItem" data-name="营销">
+        <view class="grid-icon" style="background-color: #ff0000;">
+          <text class="icon-text">销</text>
+        </view>
+        <text class="grid-label">营销</text>
+      </view>
     </view>
   </view>
+
 </view>

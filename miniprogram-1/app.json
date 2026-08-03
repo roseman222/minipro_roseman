@@ -2,7 +2,8 @@
   "pages": [
     "pages/learn/learn",
     "pages/practice/practice",
-    "pages/profile/profile"
+    "pages/profile/profile",
+    "pages/content_learn/content"
   ],
   "window": {
     "backgroundTextStyle": "light",
